@@ -1,0 +1,9 @@
+1. linear search
+2. binary search without recursion
+3. binary search with recursion
+4. to solve the given equation 1+1/2+1/4+...1/2^n-1    - #series
+5. to implement selection sort
+6. to implement merge sort
+7. to implement quick sort
+8. implement dfs using c
+9. Quick select algo
